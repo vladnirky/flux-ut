@@ -1,0 +1,7 @@
+{
+    "policy_groups": [
+        "audio",
+        "content_exchange"
+    ],
+    "policy_version": "$ENV{APPARMOR_POLICY}"
+}

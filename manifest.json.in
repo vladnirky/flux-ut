@@ -1,0 +1,15 @@
+{
+    "name": "flux.wthskll",
+    "description": "Audiobook player with variable playback speed",
+    "architecture": "$ENV{ARCH}",
+    "title": "flux",
+    "hooks": {
+        "flux": {
+            "apparmor": "flux.apparmor",
+            "desktop":  "flux.desktop"
+        }
+    },
+    "version": "1.0.3",
+    "maintainer": "wthskll <357731689+wthskill@users.noreply.github.com>",
+    "framework" : "$ENV{CLICK_FRAMEWORK}"
+}

@@ -1,0 +1,8 @@
+clickable_minimum_required: 8.8.0
+builder: cmake
+framework: ubuntu-touch-24.04-1.x
+kill: flux
+dependencies_target:
+  - libgstreamer1.0-dev
+  - libgstreamer-plugins-base1.0-dev
+  - libminizip-dev

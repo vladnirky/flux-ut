@@ -1,0 +1,9 @@
+[Desktop Entry]
+_Name=flux
+_Comment=Audiobooks at your speed
+Exec=flux %U
+Icon=assets/logo.svg
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
+X-Lomiri-Splash-Color=#0F0F12

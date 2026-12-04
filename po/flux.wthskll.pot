@@ -1,0 +1,386 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the flux.wthskll package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: flux.wthskll\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 12:18+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ../qml/BackgroundGuidePage.qml:27 ../qml/OnboardingPage.qml:24
+msgid "Close"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:106
+msgid "Keep listening with the screen off"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:107
+msgid ""
+"To save battery, Ubuntu Touch pauses apps that are in the background or when "
+"the screen turns off. That can stop your book. You can allow flux to keep "
+"running, once, with the free app <b>UT Tweak Tool</b>."
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:138
+msgid "1. Install UT Tweak Tool"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:139
+msgid ""
+"Get <b>UT Tweak Tool</b> from the OpenStore. Skip this step if you already "
+"have it."
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:146
+msgid "Open in OpenStore"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:156
+msgid "2. Find flux"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:157
+msgid ""
+"Open UT Tweak Tool, tap the menu at the top left and choose <b>Apps + "
+"Scopes</b>. Then tap <b>flux</b> in the list."
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:161
+msgid "Behavior"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:162
+msgid "Apps + Scopes"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:163
+msgid "System"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:172
+msgid "3. Prevent app suspension"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:173
+msgid ""
+"Turn on <b>Prevent app suspension</b>. If flux is open, close it and start "
+"it again. Your books now keep playing with the screen off."
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:178
+msgid "Prevent app suspension"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:208 ../qml/OnboardingPage.qml:173
+msgid "Done"
+msgstr ""
+
+#: ../qml/BackgroundGuidePage.qml:208 ../qml/OnboardingPage.qml:172
+msgid "Next"
+msgstr ""
+
+#: ../qml/BookRow.qml:79
+msgid "Reading…"
+msgstr ""
+
+#: ../qml/BookRow.qml:81
+msgid "Finished"
+msgstr ""
+
+#: ../qml/BookRow.qml:84
+msgid "%1 chapters"
+msgstr ""
+
+#: ../qml/BookRow.qml:85 ../qml/ContinueCard.qml:86 ../qml/PlayerPage.qml:210
+msgid "%1 left"
+msgstr ""
+
+#: ../qml/BookSheet.qml:30
+msgid "Start over"
+msgstr ""
+
+#: ../qml/BookSheet.qml:43
+msgid "Remove from phone"
+msgstr ""
+
+#: ../qml/BookSheet.qml:43
+msgid "Tap again to delete"
+msgstr ""
+
+#: ../qml/BookSheet.qml:45
+msgid "The files are deleted. This can't be undone."
+msgstr ""
+
+#: ../qml/ChaptersSheet.qml:9 ../qml/PlayerPage.qml:342
+msgid "Chapters"
+msgstr ""
+
+#: ../qml/ChaptersSheet.qml:59
+msgid "Now playing"
+msgstr ""
+
+#: ../qml/ChaptersSheet.qml:59
+msgid "Paused here"
+msgstr ""
+
+#: ../qml/ContinueCard.qml:45
+msgid "CONTINUE LISTENING"
+msgstr ""
+
+#: ../qml/ImportIllustration.qml:85
+msgid "1 book"
+msgstr ""
+
+#: ../qml/ImportPicker.qml:32
+msgid "Add audiobooks from"
+msgstr ""
+
+#: ../qml/ImportProgress.qml:25
+#, javascript-format
+msgid "Adding audiobooks… %1%"
+msgstr ""
+
+#: ../qml/LibraryHeader.qml:18
+msgid "Library"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:32
+msgid "Library updated."
+msgstr ""
+
+#: ../qml/LibraryPage.qml:91
+msgid "Title or author"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:105
+msgid "Cancel"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:129
+msgid "%1 result"
+msgid_plural "%1 results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/LibraryPage.qml:130
+msgid "All titles"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:146
+msgid "No titles match “%1”."
+msgstr ""
+
+#: ../qml/LibraryPage.qml:215
+msgid "No audiobooks yet"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:225
+msgid ""
+"Add a book as one file (for example M4B or MP3) or as a <b>ZIP</b> with all "
+"its files. Pick it in the File Manager."
+msgstr ""
+
+#: ../qml/LibraryPage.qml:238 ../qml/SettingsPage.qml:35
+msgid "Add audiobooks"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:245
+msgid "How it works"
+msgstr ""
+
+#: ../qml/LibraryPage.qml:254
+msgid "Removed “%1”."
+msgstr ""
+
+#: ../qml/Main.qml:216
+msgid "Added “%1”."
+msgstr ""
+
+#: ../qml/Main.qml:217
+msgid "Added %1 audiobooks."
+msgstr ""
+
+#: ../qml/Main.qml:239
+msgid "You finished “%1”"
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:24
+msgid "Skip"
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:42
+msgid "Bring your own audiobooks"
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:43
+msgid ""
+"flux plays audiobooks you have as files: one file per book, or a ZIP with "
+"all the files of a book."
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:97
+msgid "Add a book"
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:98
+msgid ""
+"Tap <b>+</b> in the library and pick the book in the File Manager. A book "
+"that is one file is added as it is. A book made of many files should be a "
+"<b>ZIP</b>, so you only pick one file."
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:111
+msgid "Get books onto your phone"
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:112
+msgid ""
+"Copy them from a computer over USB, for example into <b>Downloads</b>, or "
+"download them on the phone. flux keeps its own copy, so you can delete the "
+"original afterwards. Apps on Ubuntu Touch can't look through your files: you "
+"decide what flux gets."
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:134
+msgid "Add audiobooks now"
+msgstr ""
+
+#: ../qml/OnboardingPage.qml:174
+msgid "Start listening"
+msgstr ""
+
+#: ../qml/PlayerPage.qml:103
+msgid "NOW PLAYING"
+msgstr ""
+
+#: ../qml/PlayerPage.qml:332
+msgid "Sleep"
+msgstr ""
+
+#: ../qml/PlayerPage.qml:352
+msgid "How to play books in background"
+msgstr ""
+
+#: ../qml/SettingsPage.qml:18
+msgid "Settings"
+msgstr ""
+
+#: ../qml/SettingsPage.qml:31
+msgid "LIBRARY"
+msgstr ""
+
+#: ../qml/SettingsPage.qml:36
+msgid "One file or a ZIP per book"
+msgstr ""
+
+#: ../qml/SettingsPage.qml:43
+msgid "Storage used"
+msgstr ""
+
+#: ../qml/SettingsPage.qml:44
+msgid "%1 book"
+msgid_plural "%1 books"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/SettingsPage.qml:56
+msgid ""
+"flux keeps its own copy of each book. To remove a book from your phone, hold "
+"it in the library."
+msgstr ""
+
+#: ../qml/SettingsPage.qml:59
+msgid "HELP"
+msgstr ""
+
+#: ../qml/SettingsPage.qml:63
+msgid "How flux works"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:9
+msgid "Sleep timer"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:12
+msgid "Off"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:13
+msgid "5 minutes"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:14
+msgid "10 minutes"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:15
+msgid "15 minutes"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:16
+msgid "30 minutes"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:17
+msgid "45 minutes"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:18
+msgid "1 hour"
+msgstr ""
+
+#: ../qml/SleepSheet.qml:19
+msgid "End of chapter"
+msgstr ""
+
+#: ../qml/SpeedSheet.qml:10
+msgid "Playback speed"
+msgstr ""
+
+#: ../qml/SpeedSheet.qml:123
+msgid "Pitch correction is not available on this device."
+msgstr ""
+
+#: ../qml/Theme.qml:64
+msgid "%1 GB"
+msgstr ""
+
+#: ../qml/Theme.qml:65
+msgid "%1 MB"
+msgstr ""
+
+#: ../qml/Theme.qml:73
+msgid "%1h"
+msgstr ""
+
+#: ../qml/Theme.qml:73
+msgid "%1h %2m"
+msgstr ""
+
+#: ../qml/Theme.qml:74
+msgid "%1m"
+msgstr ""
+
+#: ../qml/components/SearchField.qml:8
+msgid "Search"
+msgstr ""
+
+#: flux.desktop.in.h:1
+msgid "flux"
+msgstr ""
+
+#: flux.desktop.in.h:2
+msgid "Audiobooks at your speed"
+msgstr ""
